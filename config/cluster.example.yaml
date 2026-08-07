@@ -1,0 +1,24 @@
+cluster:
+  name: fbs-interlock
+
+gateway:
+  version: v3.2.0
+
+virtual_ip:
+  address: 10.0.0.50
+  prefix: 24
+  interface: eno1
+  virtual_router_id: 51
+
+nodes:
+  - name: gw1
+    address: 10.0.0.51
+    priority: 150
+
+  - name: gw2
+    address: 10.0.0.52
+    priority: 100
+
+  - name: gw3
+    address: 10.0.0.53
+    priority: 50
